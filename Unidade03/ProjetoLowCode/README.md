@@ -1,6 +1,6 @@
 Informar o nome dos integrantes do grupo:
 - Igor Baffi Felippelli Vieira
-- João Ricardo Barbosa Matos
+- João Ricardo Barbosa Matos --> Link do repositório: https://github.com/matosjoaoricardo-gif/tendencias_em_ciencia_da_computacao_JR
 
 Plataforma Lovable - Low Code
 
